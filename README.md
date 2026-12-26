@@ -3,10 +3,19 @@
 
 ### Programming Languages
 
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+### Computer Science Fundamentals
+
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-6A0DAD?style=for-the-badge)
+![OOP](https://img.shields.io/badge/Object_Oriented_Programming-007396?style=for-the-badge)
+![DBMS](https://img.shields.io/badge/DBMS-336791?style=for-the-badge)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-FF6F00?style=for-the-badge)
 
 ### Frontend Development
 
